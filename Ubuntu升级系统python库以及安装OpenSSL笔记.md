@@ -25,9 +25,9 @@ $ ./configure --enable-unicode=ucs4
 ```
 * 上面的过程很漫长，可以另开一个终端开始安装依赖库，下面是 ubuntu 系统的命令，其他系统记得更换命令如 yum 以及依赖库名称
 ```shell
-sudo apt-get install -y openssl
-sudo apt-get install -y libssl-dev # 即 openssl-devel
-sudo apt-get install -y libffi-dev # 即 libffi-devel
+$ sudo apt-get install -y openssl
+$ sudo apt-get install -y libssl-dev # 即 openssl-devel
+$ sudo apt-get install -y libffi-dev # 即 libffi-devel
 ```
 * 等 python 的 configure 结束后，运行下面两个命令：
 ```shell
