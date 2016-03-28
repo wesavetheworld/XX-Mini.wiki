@@ -45,12 +45,11 @@ $ sudo easy_install --upgrade pip
 $ sudo pip install pyOpenSSL
 ```
 * 至此，大功告成啦！
-* 如果运行 goagent-gtk.py 提示：请安装python-gtk2，那是因为新安装的 python 不搜索 dist-packages 目录，执行下面命令即可，我就是这么做的。如果有更好的办法欢迎讨论。
+* 如果运行 goagent-gtk.py 提示：请安装python-gtk2，那是因为新安装的 python 不搜索 dist-packages 目录，执行下面命令即可。
 ```shell
-$ cd /usr/lib/python2.7/dist-packages
-$ sudo cp -r gtk* ../site-packages/
-$ sudo cp -r pygtk* ../site-packages/
-$ sudo cp -r gobject* ../site-packages/
-$ sudo cp -r glib* ../site-packages/
-$ sudo cp -r cairo* ../site-packages/
+$ gedit ~/.bashrc
+# 在弹出的文件中另起一行输入下面内容，然后保存文件并关闭
+export PYTHONPATH=$PYTHONPATH:/usr/lib/python2.7/dist-packages:/usr/local/lib/python2.7/dist-packages
+# 关闭文本编辑器后输入下面代码
+$ source ~/.bashrc
 ```
