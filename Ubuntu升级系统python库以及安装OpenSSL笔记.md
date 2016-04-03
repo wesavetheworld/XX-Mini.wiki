@@ -53,3 +53,8 @@ export PYTHONPATH=$PYTHONPATH:/usr/lib/python2.7/dist-packages:/usr/local/lib/py
 # 关闭文本编辑器后输入下面代码
 $ source ~/.bashrc
 ```
+* 如果 Ubuntu 系统托盘图标不显示：
+```shell
+$ sudo apt-get install -y python-appindicator
+$ sudo apt-get install -y python-vte
+```
