@@ -15,7 +15,7 @@ opkg install pyopenssl python-openssl --force-depends --force-overwrite
  ```
   * --force-depends --force-overwrite指令应该是强制安装的意思，如果能直接安装不用加，如果安装错误可以尝试，但是可能会出现其他错误，我强制安装没有问题，不保证其他朋友不出问题。
 
-5. 使用SSH 指令运行xx-mini `python /../xx-mini/propy.py` 路径根据自己吧文件放的位置调整。
+5. 使用SSH 指令运行xx-mini `python /../xx-mini/propy.py` 路径根据自己文件的位置调整。
 
 　
 * 如果开始扫描IP了应该就属于安装成功了，慢慢的等扫描结束吧。
