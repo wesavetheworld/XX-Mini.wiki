@@ -1,4 +1,4 @@
-*1 申请APPID，若用公用可跳过此步。https://github.com/XX-net/XX-Net/wiki/how-to-create-my-appids写的很详细。   
+*1 申请APPID，若用公用可跳过此步。https://github.com/XX-net/XX-Net/wiki/how-to-create-my-appids    写的很详细。   
 
 *2 下载xx-mini并解压缩，根据主页说明修改proxy.ini。   
 
