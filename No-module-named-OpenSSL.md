@@ -24,5 +24,5 @@ $ easy_install PyCrypto
 其他 Linux 系统：
 ```shell
 $ yum install libffi-devel openssl-devel
-$ pip install cryptography
+$ pip install pyOpenSSL
 ```
